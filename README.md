@@ -5,10 +5,11 @@ Anyone can contribute, without joining the GitHub organisation or taking on main
 
 ## People and decisions
 
-- **Maintainers** lead package development, releases, contributor support, new maintainer appointments, and handovers.
-- **Members** help with tasks they choose, with only the access required for that work.
-- **Owners** handle access, repository transfers, account recovery, and GitHub settings.
-- **The Steering Committee** consists of the GitHub organisation Owners. It sets organisational scope and shared policies, decides which packages to admit, resolves disputes, and appoints its replacements.
+- **Maintainers** lead package development, releases, contributor support, new maintainer appointments, and handovers. They have GitHub Maintain access to their packages.
+- **Members** belong to the GitHub organisation and have the access they need for the work they choose.
+- **Outside collaborators** have access to specific repositories without joining the GitHub organisation.
+- **Owners** hold the GitHub organisation Owner role and handle access, repository transfers, account recovery, and GitHub settings.
+- **The Steering Committee** sets organisational scope and shared policies, decides which packages to admit, resolves disputes, and appoints its replacements. Every Committee member is a GitHub organisation Owner.
 
 See [Accounts and access](ACCOUNTS_AND_ACCESS.md) for GitHub permissions.
 

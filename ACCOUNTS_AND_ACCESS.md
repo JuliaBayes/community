@@ -1,20 +1,16 @@
 # Accounts and access
 
-Maintainers request access for their teams. Any Owner can grant it under these rules.
-Disputes and exceptions go to the Steering Committee.
+See [People and decisions](README.md#people-and-decisions) for the community roles.
 
-| Role                  | GitHub access                          |
-|-----------------------|----------------------------------------|
-| Steering Committee    | Organisation Owner                     |
-| Maintainer            | Maintain permissions on their packages |
-| Member                | Access granted by an Owner as needed   |
-| External Collaborator | Access granted by an Owner as needed   |
+Maintainers request the repository access their teams need. Any Owner can grant it.
+An Owner can grant repository Admin access when a task needs it.
+Maintainers with repository Admin access can invite outside collaborators to that repository.
+
+The Steering Committee decides who gains or loses GitHub Owner access.
+It also handles disputes and exceptions.
 
 Owner access doesn't confer ownership of packages or copyright.
-An Owner can grant repository Admin access when a task needs it.
 Anyone can contribute without joining the organisation.
-
-Maintainers can vouch for Members or external collaborators. An Owner grants the agreed access to the relevant repositories.
 
 ## Keeping your account safe
 
