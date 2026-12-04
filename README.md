@@ -20,6 +20,10 @@ Copyright, existing licenses, and credit stay intact.
 JuliaBayes Owners gain administrative access to host the repository.   
 Hosting doesn't promise maintenance or certify scientific quality.
 
+JuliaBayes hosts the package repository in its GitHub organisation and lists the package in the [ecosystem](https://juliabayes.org/ecosystem/). Package teams can publish their docs under `juliabayes.org`.
+
+The package team leads maintenance, releases, documentation, and user support. Before transfer, agree with the Steering Committee on any extra help the package needs, such as setting up docs or finding a new Maintainer.
+
 To bring a package into JuliaBayes, a Maintainer opens a [package request](https://github.com/JuliaBayes/juliabayes.github.io/issues/new?template=bring-package.yml) and an issue in the package's repository.
 Link the two issues and record the package team's consent in the package issue.
 
