@@ -37,7 +37,7 @@ Owners **must** use passkeys on their GitHub account. Using a physical security 
 
 ## Signing
 
-We **strongly encourage** verified signatures on protected branches, including bot commits, and on release tags.  
+We **require** verified signatures on commits to protected branches and on release tags, including those created by bots.  
 Unsigned PRs are welcome: merge with a signed commit that preserves credit and the PR link.  
 GitHub's verified signatures are accepted.  
 Check release workflows before enforcing these rules, and record any bypass.  
