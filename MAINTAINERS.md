@@ -5,6 +5,7 @@
 Every package needs:
 
 - Contributor instructions, test commands, Maintainer contacts, and release steps.
+- A policy for AI-assisted contributions in the contributor guide. Maintainers can adopt the [JuliaBayes default](https://github.com/JuliaBayes/.github/blob/main/CONTRIBUTING.md#ai-assisted-work) or set their own policy.
 - Documentation with installation steps, a worked example, and an API reference.
 - Issues enabled and appropriate issue templates set up.
 - CI tests that must pass before merge.
