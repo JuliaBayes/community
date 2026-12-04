@@ -19,7 +19,7 @@ Everyone with access **must**:
 - Be the sole user of their GitHub account, enable 2FA, and follow the code of conduct.
 - Store recovery codes safely and register a second 2FA method.
 - Relinquish access they no longer need.
-- Tell an Owner about lost keys or suspected account misuse, and take appropriate steps to actively mitigate.
+- Promptly tell an Owner about lost or compromised keys or tokens, or suspected account misuse, and revoke the affected credentials.
 
 Everyone **should** use passkeys or security keys, sign commits with GPG or SSH, and share a reachable contact.
 A personal email address needn't be public.
