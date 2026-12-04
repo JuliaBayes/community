@@ -4,7 +4,7 @@
 
 Every package needs:
 
-- Contributor instructions, test commands, maintainer contacts, and release steps.
+- Contributor instructions, test commands, Maintainer contacts, and release steps.
 - Documentation with installation steps, a worked example, and an API reference.
 - Issues enabled and appropriate issue templates set up.
 - CI tests that must pass before merge.
@@ -23,13 +23,13 @@ Keep required notices and check compatibility when using others' work.
 Existing licenses survive a transfer. License changes need the relevant rights holders' agreement.
 Agree exceptions with the Steering Committee.
 
-## New maintainers and packages
+## New Maintainers and packages
 
-For a new maintainer:
+For a new Maintainer:
 
-- Agree responsibilities with the existing maintainers for that package and update maintainer contacts.
+- Agree responsibilities with the existing Maintainers for that package and update Maintainer contacts.
 - Meet the [account requirements](ACCOUNTS_AND_ACCESS.md#keeping-your-account-safe). The package team asks an Owner for your access.
-- Walk through tests, reviews, documentation, and a release with an existing maintainer.
+- Walk through tests, reviews, documentation, and a release with an existing Maintainer.
 
 For an incoming package:
 
@@ -38,6 +38,6 @@ For an incoming package:
 - Agree on a plan with the Steering Committee for any package requirements to complete after the move.
 - Check URLs, registry entries, CI, documentation, access, and release automation after the move.
 
-One maintainer is enough. Where possible, name a backup who can restore access or find help.  
+One Maintainer is enough. Where possible, name a backup who can restore access or find help.  
 If you need a break, share what handover you can and update contacts.  
 You don't have to wait for a replacement.
