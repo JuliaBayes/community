@@ -30,7 +30,7 @@ Owners **must** use passkeys on their GitHub account. Using a physical security 
 
 ## Organisation settings
 
-- Keep at least two Owners able to recover the organisation and release services independently.
+- At least two accounts must hold the GitHub organisation’s Owner role at all times.
 - Enforce 2FA, including for outside collaborators. Give notice and setup help.
 - Limit bot permissions and review credentials, apps, and access when responsibilities change.
 - Assess trust through relevant conduct, not reputation or affiliation.
