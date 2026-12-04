@@ -39,5 +39,5 @@ For an incoming package:
 - Check URLs, registry entries, CI, documentation, access, and release automation after the move.
 
 One Maintainer is enough. Where possible, name a backup who can restore access or find help.  
-If you need a break, share what handover you can and update contacts.  
+If you need a break, share as much handover information as you can and update the Maintainer contacts.  
 You don't have to wait for a replacement.
