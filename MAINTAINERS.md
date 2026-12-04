@@ -12,8 +12,8 @@ Every package needs:
 
 Maintainers choose tools and workflows within these requirements, including shared or local issue templates.
 Only exceptions to the shared requirements need agreement from the Steering Committee.
-Say whether the package is experimental, maintained, seeking help, or archived.
-For forks, explain the upstream relationship and any separate releases.
+State in the package documentation whether the package is experimental, maintained, seeking help, or archived.
+For forks, explain the relationship to upstream and any separate releases.
 
 ## Licenses
 
