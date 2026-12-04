@@ -2,7 +2,7 @@
 
 See [People and decisions](README.md#people-and-decisions) for the community roles.
 
-Maintainers request the repository access their teams need. Any Owner can grant it.
+Maintainers request the repository access their teams need from the organisation's Owners.
 An Owner can grant repository Admin access when a task needs it.
 Maintainers with repository Admin access can invite outside collaborators to that repository.
 
