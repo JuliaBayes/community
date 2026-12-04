@@ -17,7 +17,7 @@ Anyone can contribute without joining the organisation.
 Everyone with access **must**:
 
 - Be the sole user of their GitHub account, enable 2FA, and follow the code of conduct.
-- Store recovery codes safely and have a second way to sign in.
+- Store recovery codes safely and register a second 2FA method.
 - Relinquish access they no longer need.
 - Tell an Owner about lost keys or suspected account misuse, and take appropriate steps to actively mitigate.
 
