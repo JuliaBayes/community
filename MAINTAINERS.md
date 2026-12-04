@@ -19,7 +19,7 @@ For forks, explain the relationship to upstream and any separate releases.
 
 Use MIT or Apache-2.0 for new code and CC-BY-SA-4.0 for documentation prose.
 Code examples use the code license. Make this distinction clear in license notices.
-Keep required notices and check compatibility when using others' work.
+For copied or adapted work, check license compatibility and provide appropriate attribution in each file.
 Existing licenses survive a transfer. License changes need the relevant rights holders' agreement.
 Agree exceptions with the Steering Committee.
 
