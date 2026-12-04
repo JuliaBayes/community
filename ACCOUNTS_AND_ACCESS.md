@@ -24,7 +24,7 @@ Everyone with access **must**:
 Everyone **should** use passkeys or security keys, sign commits with GPG or SSH, and share a reachable contact.
 A personal email address needn't be public.
 
-Owners and repository Maintainers **must** sign commits and release tags.  
+Owners and repository Maintainers **must** sign their commits and any release tags they create directly.  
 Owners and repository Maintainers **must** be contactable on the Julia Language Slack.  
 Owners **must** use passkeys on their GitHub account. Using a physical security key is **strongly encouraged**. A software passkey is acceptable if a physical key is unavailable.
 
